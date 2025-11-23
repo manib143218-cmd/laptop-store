@@ -1,0 +1,143 @@
+body {
+  background: #f6f8fb;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+.main-navbar {
+  background: linear-gradient(90deg, #0575e6 0%, #021b79 100%);
+  box-shadow: 0 6px 24px rgba(0,0,0,0.08);
+}
+.logo-text {
+  font-weight: 600;
+  font-size: 1.5em;
+  letter-spacing: 2px;
+}
+.navbar-links .nav-btn {
+  margin-right: 1.2em;
+  font-weight: 500;
+  color: #fff !important;
+  border-radius: 6px;
+  transition: background 0.25s;
+}
+.navbar-links .nav-btn.active,
+.navbar-links .nav-btn:hover {
+  background: #33b1ef;
+  color: #fff !important;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.09);
+}
+.hero-section {
+  background: linear-gradient(90deg, #bdbdfa 0%, #d7e1ec 100%);
+  color: #071a3c;
+  padding: 3rem 1rem 2rem 1rem;
+  text-align: center;
+  border-radius: 0 0 2.5em 2.5em;
+  margin-bottom: 1.5em;
+}
+.hero-title {
+  font-size: 2.4em;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+.hero-btn {
+  margin-top: 1.4em;
+  background: linear-gradient(90deg, #0575e6 0%, #021b79 100%);
+  color: #fff !important;
+  padding: 0.7em 2.2em;
+  border-radius: 2em;
+  font-size: 1.2em;
+  font-weight: 500;
+  border: none;
+  transition: background 0.2s;
+}
+.hero-btn:hover {
+  background: #021b79;
+}
+.main-content {
+  margin-top: 1.2em;
+  margin-bottom: 1.2em;
+}
+.prod-card {
+  background: #fff;
+  border-radius: 18px;
+  padding: 2em 1em 1em 1em;
+  box-shadow: 0 8px 32px 0 rgba(28, 40, 60, .14);
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: center;
+  margin-bottom: 1.2em;
+  position: relative;
+}
+.prod-card:hover {
+  transform: translateY(-5px) scale(1.03);
+  box-shadow: 0 12px 40px 0 rgba(28,40,60,0.20);
+}
+.prod-img {
+  width: 170px;
+  border-radius: 16px;
+  margin-bottom: 1.2em;
+  box-shadow: 0 4px 16px rgba(0,115,255,0.08);
+}
+.prod-title {
+  font-size: 1.25em;
+  color: #223566;
+  font-weight: 600;
+}
+.prod-desc {
+  color: #49596a;
+  font-size: 1em;
+  margin-bottom: 0.7em;
+}
+.prod-view-btn {
+  background: linear-gradient(90deg, #2ed8ee 0%, #0575e6 100%);
+  color: #fff !important;
+  border: none;
+  border-radius: 10px;
+  padding: 0.4em 1.6em;
+  font-weight: 500;
+  margin-top: 0.7em;
+  transition: background 0.2s;
+}
+.prod-view-btn:hover {
+  background: #0575e6;
+  color: #fff !important;
+}
+.prod-specs {
+  margin: 1em 0 0.7em 0;
+  color: #474c56;
+  text-align: left;
+  list-style: disc;
+  font-size: 1em;
+  padding-left: 2em;
+}
+.prod-price {
+  color: #0dbc4a;
+  font-weight: 700;
+  font-size: 1.14em;
+  margin-bottom: 0.8em;
+  display: block;
+}
+.main-footer {
+  background: #281e36;
+  color: #fff;
+  text-align: center;
+  padding: 1em 0;
+  font-size: 1em;
+  border-radius: 1em 1em 0 0;
+  margin-top: 1.5em;
+}
+.about-section { margin: 2.5em 0 2em 0; }
+.about-card, .contact-section { background: #fff; border-radius: 18px; box-shadow: 0 2px 14px #e3e8f3; padding: 2em; margin-bottom: 1.5em;}
+.about-title { color: #0f2259; font-size: 1.4em; font-weight: 600; margin-bottom: .7em;}
+.contact-label {font-weight:600; color:#2a3864;}
+.contact-btn { background: #04846f; color: #fff !important; border: none; border-radius: 9px; margin-top: .7em;}
+.contact-btn:hover {background: #055c55;}
+.contact-info { font-size: 1.09em; color: #1d2b44;}
+/* Media Queries */
+@media (max-width: 991px) {
+  .hero-title { font-size: 2em; }
+  .prod-card {padding: 1.5em 0.7em;}
+  .prod-img {width: 120px;}
+}
+@media (max-width: 767px) {
+  .hero-section {padding: 2em 0.2em 1em 0.2em;}
+  .navbar-links .nav-btn {margin-right: 0.6em;}
+  .main-footer {font-size: 0.9em;}
+}
